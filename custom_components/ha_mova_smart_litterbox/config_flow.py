@@ -16,6 +16,7 @@ from .const import (
     CONF_REGION,
     CONF_UID,
     COUNTRY_CHOICES,
+    COUNTRY_REGION_MAP,
     DEFAULT_COUNTRY,
     DOMAIN,
 )
@@ -50,6 +51,7 @@ class MovaLitterboxConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
                 email=user_input[CONF_EMAIL],
                 password=user_input[CONF_PASSWORD],
                 country=user_input[CONF_COUNTRY],
+                region=COUNTRY_REGION_MAP.get(user_input[CONF_COUNTRY]),
             )
             try:
                 await client.login()
@@ -122,7 +124,7 @@ class MovaLitterboxConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
                 email=existing_data[CONF_EMAIL],
                 password=user_input[CONF_PASSWORD],
                 country=existing_data[CONF_COUNTRY],
-                region=existing_data.get(CONF_REGION),
+                region=existing_data.get(CONF_REGION) or COUNTRY_REGION_MAP.get(existing_data[CONF_COUNTRY]),
             )
             try:
                 await client.login()

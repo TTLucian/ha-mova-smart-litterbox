@@ -6,7 +6,7 @@ Reverse-engineered from the MOVAhome Android app (`com.dreame.movahome`).
 
 Base URL: `https://{region}.iot.mova-tech.com:13267`
 
-Known regions: `eu`, `cn`, `us`, `sg`, `in`, `ru`
+Known regions: `eu`, `cn`, `us`, `sg`, `in`, `ru`, `kr`
 
 ## Authentication
 

@@ -27,6 +27,19 @@ from custom_components.ha_mova_smart_litterbox.time import (
 
 
 class CleaningScheduleTests(unittest.TestCase):
+    def test_invalid_schedule_keeps_controls_readable_and_unknown(self) -> None:
+        coordinator = MagicMock()
+        coordinator.data = {"properties": {(3, 7): None}}
+        coordinator.async_set_property = AsyncMock()
+
+        day_switch = MovaCleaningScheduleDaySwitch(coordinator, "device-id", 6)
+        time_entity = MovaCleaningScheduleTimeEntity(coordinator, "device-id")
+
+        self.assertFalse(day_switch.available)
+        self.assertIsNone(day_switch.is_on)
+        self.assertFalse(time_entity.available)
+        self.assertIsNone(time_entity.native_value)
+
     def test_verified_schedule_values_decode_and_reencode(self) -> None:
         schedules, error = parse_cleaning_schedules("FF0307C51739")
 

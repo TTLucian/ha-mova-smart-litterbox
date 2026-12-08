@@ -10,6 +10,12 @@ from .entity import MovaBaseEntity
 
 
 class MovaCleaningScheduleEntity(MovaBaseEntity):
+    @property
+    def available(self) -> bool:
+        raw_value = self.coordinator.data.get("properties", {}).get((3, 7))
+        _, error = parse_cleaning_schedules(raw_value)
+        return super().available and error is None
+
     def _schedules(self) -> list[CleaningSchedule]:
         raw_value = self.coordinator.data.get("properties", {}).get((3, 7))
         schedules, error = parse_cleaning_schedules(raw_value)
@@ -18,7 +24,10 @@ class MovaCleaningScheduleEntity(MovaBaseEntity):
         return schedules
 
     def _selected_schedule(self) -> CleaningSchedule | None:
-        schedules = self._schedules()
+        raw_value = self.coordinator.data.get("properties", {}).get((3, 7))
+        schedules, error = parse_cleaning_schedules(raw_value)
+        if error is not None or schedules is None:
+            return None
         if not schedules:
             return None
         index = self.coordinator.selected_cleaning_schedule_slot(len(schedules))

@@ -2,15 +2,10 @@
 
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://github.com/hacs/integration)
 
-Custom [Home Assistant](https://www.home-assistant.io/) integration for the MOVA MeowgicPod LB10 Prime self-cleaning smart litter box.
+Custom [Home Assistant](https://www.home-assistant.io/) integration for MOVA smart litter boxes.
 
 Reverse-engineered from the MOVAhome Android app.
-
-## Supported Devices
-
-| Model                      | Identifier              |
-| -------------------------- | ----------------------- |
-| MOVA MeowgicPod LB10 Prime | `mova.litterbox.q2504w` |
+MQTT with REST backup updates.
 
 ## Features
 
@@ -90,7 +85,7 @@ Add via **Settings > Devices & Services > Add Integration > MOVA Smart Litterbox
 | -------- | ------------------------------------------------ |
 | Email    | Your MOVAhome account email                      |
 | Password | Your MOVAhome account password                   |
-| Country  | Your country (used for initial region detection) |
+| Country  | Your account country, as an ISO 3166-1 alpha-2 code (used to select the MOVA cloud region) |
 
 If your MOVAhome account uses Google sign-in, you must also set an email/password in the MOVAhome app under account settings.
 
