@@ -31,7 +31,7 @@ jobs:
         id: get_version
         run: |
           # Robust extraction of the version value
-          VERSION=$(jq -r '.version' custom_components/ha_mova_smart_litterbox/manifest.json)
+          VERSION=$(jq -r '.version' custom_components/mova_smart_litterbox/manifest.json)
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
           echo "Version found: $VERSION"
 
@@ -68,7 +68,7 @@ jobs:
           mkdir -p dist
           # -j (junk paths) is often preferred for HA components so the zip
           # starts at the internal folder structure, but -r is fine for full custom_components
-          zip -r dist/ha-mova-smart-litterbox.zip custom_components/ha_mova_smart_litterbox
+          zip -r dist/ha-mova-smart-litterbox.zip custom_components/mova_smart_litterbox
 
       - name: Create or Update Release
         if: steps.release_notes.outputs.found == 'true' && github.event_name == 'push'

@@ -5,23 +5,23 @@ from unittest.mock import AsyncMock, MagicMock
 
 from homeassistant.exceptions import HomeAssistantError
 
-from custom_components.ha_mova_smart_litterbox.button import (
+from custom_components.mova_smart_litterbox.button import (
     MAX_CLEANING_SCHEDULES,
     MovaAddCleaningScheduleButton,
     MovaDeleteCleaningScheduleButton,
 )
-from custom_components.ha_mova_smart_litterbox.cleaning_schedule import (
+from custom_components.mova_smart_litterbox.cleaning_schedule import (
     encode_cleaning_schedules,
     format_cleaning_schedule,
     parse_cleaning_schedules,
 )
-from custom_components.ha_mova_smart_litterbox.sensor import (
+from custom_components.mova_smart_litterbox.sensor import (
     MovaCleaningScheduleInfoSensor,
 )
-from custom_components.ha_mova_smart_litterbox.switch import (
+from custom_components.mova_smart_litterbox.switch import (
     MovaCleaningScheduleDaySwitch,
 )
-from custom_components.ha_mova_smart_litterbox.time import (
+from custom_components.mova_smart_litterbox.time import (
     MovaCleaningScheduleTimeEntity,
 )
 

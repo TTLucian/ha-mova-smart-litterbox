@@ -3,16 +3,16 @@ import hashlib
 import unittest
 from unittest.mock import AsyncMock, MagicMock, patch
 
-from custom_components.ha_mova_smart_litterbox.api import (
+from custom_components.mova_smart_litterbox.api import (
     MovaApiClient,
     MovaApiError,
     MovaUnsupportedOperationError,
 )
-from custom_components.ha_mova_smart_litterbox.const import SIGN_SALT
-from custom_components.ha_mova_smart_litterbox.coordinator import (
+from custom_components.mova_smart_litterbox.const import SIGN_SALT
+from custom_components.mova_smart_litterbox.coordinator import (
     MovaLitterboxCoordinator,
 )
-from custom_components.ha_mova_smart_litterbox.sensor import (
+from custom_components.mova_smart_litterbox.sensor import (
     MovaAutoFirmwareUpdateSensor,
     MovaNoticeSettingSensor,
     MovaWeightUnitSensor,

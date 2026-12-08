@@ -50,7 +50,7 @@ To see the requests sent to MOVA and the responses it returns, enable debug logg
 logger:
   default: warning
   logs:
-    custom_components.ha_mova_smart_litterbox: debug
+    custom_components.mova_smart_litterbox: debug
 ```
 
 Restart Home Assistant after changing the logger configuration. The logs include the HTTP method, endpoint, request ID/MIoT operation summary, sanitized request parameters/body, response status, duration, result IDs/result codes, and sanitized JSON response. MQTT logs include the broker message ID and MOVA's internal message ID for correlation. Schedule values for properties `3.6` and `3.20` are redacted from API request/response logs. The integration discovers and connects to MQTT during setup, independently of DEBUG logging, and applies recognized device-property updates to Home Assistant entities as they arrive. The MQTT listener verifies the broker against the bundled MOVA/Dreame CA, checks the hostname, and never publishes. Certificate loading runs in Home Assistant's executor to avoid blocking its event loop. After a property write is accepted by the API, the integration updates the local entity state optimistically; MQTT or the regular 60-second REST poll reconciles it with device state. REST reads already in flight cannot overwrite a newer write or MQTT update. A device-side rejection that is not returned by the API may not be visible until MQTT or the next poll. **Manual Air Purification** and **Manual Deodorizing** are momentary buttons; they are unavailable while the device reports a known active action, to avoid overlapping commands. Set deodorizing duration with **Deodorizing Spray Duration**. REST polling remains enabled every 60 seconds as a backup and for pet, visit, and consumable data that has not been observed on MQTT. During development, MQTT DEBUG logs include candidate and verified brokers, the exact subscription topic, message topic/QoS/retain/message ID/size, parsed property coordinates and mapped keys, event service/event/argument IDs, and raw payload. Payloads may contain personal data, including account/device identifiers or pet and visit details. Keep debug logs private, redact them before sharing, and disable debug logging after troubleshooting. Raw MQTT payload and topic logging must be removed or redacted before release. MQTT account credentials are never logged. The full device-list response is omitted from logs. Authorization headers are not logged. Passwords, tokens, account/device/pet identifiers, names, photos, serial numbers, and the serial-number and DND-schedule property values are redacted from HTTP diagnostics. Other HTTP response values (which may include visit or pet data) can still be personal.
@@ -68,18 +68,12 @@ Two diagnostic binary sensors distinguish separate connectivity signals: **MOVA 
 
 ### Manual
 
-Copy `custom_components/ha_mova_smart_litterbox/` to your Home Assistant `custom_components/` directory and restart.
+Copy `custom_components/mova_smart_litterbox/` to your Home Assistant `custom_components/` directory and restart.
 
 ## Configuration
 
 Add via **Settings > Devices & Services > Add Integration > MOVA Smart Litterbox**.
 
-> **Breaking rename:** Existing installations of the old
-> `mova_litterbox` integration must remove that config entry before adding
-> `ha_mova_smart_litterbox`. Home Assistant does not support changing an
-> integration config entry's domain in place. The device's entity unique IDs
-> are unchanged, so automations can usually be repaired by selecting the newly
-> created entities.
 
 | Field    | Description                                      |
 | -------- | ------------------------------------------------ |
@@ -233,7 +227,7 @@ Clean (`3.1`), Empty (`3.2`), and Level (`3.3`) are exposed as buttons and requi
 
 The integration reads these through `/dreame-user-iot/iotuserdata/getDeviceData` and exposes them as read-only sensors.
 
-The app schema provides a credible **Factory Reset** action: SIID `5`, AIID `2`, with `[{\"piid\": 2, \"value\": 0}]`. It is exposed only as the guarded `ha_mova_smart_litterbox.factory_reset` service, never as a normal button. It requires `confirm: true` and is destructive.
+The app schema provides a credible **Factory Reset** action: SIID `5`, AIID `2`, with `[{\"piid\": 2, \"value\": 0}]`. It is exposed only as the guarded `mova_smart_litterbox.factory_reset` service, never as a normal button. It requires `confirm: true` and is destructive.
 
 The **Refilled** action has no identified network reset endpoint, so it is not exposed.
 

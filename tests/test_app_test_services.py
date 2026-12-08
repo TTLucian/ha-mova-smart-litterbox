@@ -6,15 +6,15 @@ from unittest.mock import AsyncMock, MagicMock, patch
 import probatio
 import yaml  # type: ignore[import-untyped]
 
-from custom_components.ha_mova_smart_litterbox.api import MovaApiClient
-from custom_components.ha_mova_smart_litterbox.const import (
+from custom_components.mova_smart_litterbox.api import MovaApiClient
+from custom_components.mova_smart_litterbox.const import (
     COUNTRY_CHOICES,
     COUNTRY_REGION_MAP,
 )
-from custom_components.ha_mova_smart_litterbox.coordinator import (
+from custom_components.mova_smart_litterbox.coordinator import (
     MovaLitterboxCoordinator,
 )
-from custom_components.ha_mova_smart_litterbox.services import CONFIRM_SCHEMA
+from custom_components.mova_smart_litterbox.services import CONFIRM_SCHEMA
 
 
 class AppTestServiceTests(unittest.TestCase):
@@ -28,7 +28,7 @@ class AppTestServiceTests(unittest.TestCase):
         self.assertEqual(COUNTRY_REGION_MAP["KR"], "kr")
 
     def test_services_yaml_exposes_guarded_services_in_ui(self) -> None:
-        service_file = Path(__file__).parents[1] / "custom_components" / "ha_mova_smart_litterbox" / "services.yaml"
+        service_file = Path(__file__).parents[1] / "custom_components" / "mova_smart_litterbox" / "services.yaml"
         services = yaml.safe_load(service_file.read_text())
 
         self.assertIn("factory_reset", services)

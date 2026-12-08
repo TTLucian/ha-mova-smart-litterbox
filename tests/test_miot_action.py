@@ -6,14 +6,14 @@ from unittest.mock import AsyncMock, patch
 import aiohttp
 from homeassistant.exceptions import HomeAssistantError
 
-from custom_components.ha_mova_smart_litterbox.api import (
+from custom_components.mova_smart_litterbox.api import (
     MovaApiClient,
     MovaApiError,
     _api_response_summary,
     _miot_request_summary,
 )
-from custom_components.ha_mova_smart_litterbox.const import ENDPOINT_SEND_COMMAND
-from custom_components.ha_mova_smart_litterbox.coordinator import (
+from custom_components.mova_smart_litterbox.const import ENDPOINT_SEND_COMMAND
+from custom_components.mova_smart_litterbox.coordinator import (
     MovaLitterboxCoordinator,
 )
 

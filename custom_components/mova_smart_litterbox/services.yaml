@@ -4,7 +4,7 @@ factory_reset:
       required: true
       selector:
         entity:
-          integration: ha_mova_smart_litterbox
+          integration: mova_smart_litterbox
     confirm:
       required: true
       default: false
@@ -17,7 +17,7 @@ calibrate_scale:
       required: true
       selector:
         entity:
-          integration: ha_mova_smart_litterbox
+          integration: mova_smart_litterbox
     confirm:
       required: true
       default: false
@@ -30,7 +30,7 @@ sync_timezone:
       required: true
       selector:
         entity:
-          integration: ha_mova_smart_litterbox
+          integration: mova_smart_litterbox
     confirm:
       required: true
       default: false

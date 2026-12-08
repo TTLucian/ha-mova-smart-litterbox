@@ -2,21 +2,21 @@ import asyncio
 import unittest
 from unittest.mock import AsyncMock, MagicMock, patch
 
-from custom_components.ha_mova_smart_litterbox.alerts import (
+from custom_components.mova_smart_litterbox.alerts import (
     decode_bitmask,
     describe_alert_value,
 )
-from custom_components.ha_mova_smart_litterbox.api import MovaApiClient, MovaApiError
-from custom_components.ha_mova_smart_litterbox.binary_sensor import (
+from custom_components.mova_smart_litterbox.api import MovaApiClient, MovaApiError
+from custom_components.mova_smart_litterbox.binary_sensor import (
     MovaActiveFaultSensor,
     MovaActiveWarningSensor,
 )
-from custom_components.ha_mova_smart_litterbox.button import MovaAirFilterReplacedButton
-from custom_components.ha_mova_smart_litterbox.const import (
+from custom_components.mova_smart_litterbox.button import MovaAirFilterReplacedButton
+from custom_components.mova_smart_litterbox.const import (
     READABLE_PROPERTIES,
     WARNING_CODE_MAP,
 )
-from custom_components.ha_mova_smart_litterbox.coordinator import (
+from custom_components.mova_smart_litterbox.coordinator import (
     MovaLitterboxCoordinator,
 )
 

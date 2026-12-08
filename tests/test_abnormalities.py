@@ -5,8 +5,8 @@ from unittest.mock import AsyncMock, MagicMock, patch
 
 import aiohttp
 
-from custom_components.ha_mova_smart_litterbox.api import MovaApiClient, MovaApiError
-from custom_components.ha_mova_smart_litterbox.const import ENDPOINT_ABNORMALITIES
+from custom_components.mova_smart_litterbox.api import MovaApiClient, MovaApiError
+from custom_components.mova_smart_litterbox.const import ENDPOINT_ABNORMALITIES
 
 
 class AbnormalityTests(unittest.TestCase):

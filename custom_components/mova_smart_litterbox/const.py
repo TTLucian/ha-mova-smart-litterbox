@@ -1,6 +1,6 @@
 from homeassistant.const import Platform
 
-DOMAIN = "ha_mova_smart_litterbox"
+DOMAIN = "mova_smart_litterbox"
 
 PASSWORD_SALT = "RAylYC%fmSKp7%Tq"
 SIGN_SALT = "gigxlmqwZ]7oWZUF"

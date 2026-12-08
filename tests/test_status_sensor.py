@@ -1,7 +1,7 @@
 import unittest
 from unittest.mock import MagicMock
 
-from custom_components.ha_mova_smart_litterbox.sensor import (
+from custom_components.mova_smart_litterbox.sensor import (
     MovaDeviceStatusSensor,
     MovaErrorCodeSensor,
 )

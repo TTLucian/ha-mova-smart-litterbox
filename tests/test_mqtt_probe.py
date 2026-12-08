@@ -7,7 +7,7 @@ from unittest.mock import AsyncMock, MagicMock, call, patch
 
 from homeassistant.exceptions import HomeAssistantError
 
-from custom_components.ha_mova_smart_litterbox.button import (
+from custom_components.mova_smart_litterbox.button import (
     MovaCancelButton,
     MovaContinueButton,
     MovaEmptyButton,
@@ -17,10 +17,10 @@ from custom_components.ha_mova_smart_litterbox.button import (
     MovaManualDeodorizingButton,
     MovaPauseButton,
 )
-from custom_components.ha_mova_smart_litterbox.coordinator import (
+from custom_components.mova_smart_litterbox.coordinator import (
     MovaLitterboxCoordinator,
 )
-from custom_components.ha_mova_smart_litterbox.mqtt import (
+from custom_components.mova_smart_litterbox.mqtt import (
     MovaMqttClient,
     _message_summary,
     _MqttEndpoint,
@@ -229,7 +229,7 @@ class MqttProbeTests(unittest.TestCase):
             patch.object(probe, "_verify_tls", new=AsyncMock(return_value=False)),
             patch.object(probe, "_listen", new=AsyncMock()) as listen,
             patch(
-                "custom_components.ha_mova_smart_litterbox.mqtt.asyncio.sleep",
+                "custom_components.mova_smart_litterbox.mqtt.asyncio.sleep",
                 new=AsyncMock(side_effect=asyncio.CancelledError),
             ),
             self.assertRaises(asyncio.CancelledError),
@@ -265,7 +265,7 @@ class MqttProbeTests(unittest.TestCase):
                 new=AsyncMock(side_effect=[OSError("connection dropped"), asyncio.CancelledError]),
             ) as listen,
             patch(
-                "custom_components.ha_mova_smart_litterbox.mqtt.asyncio.sleep",
+                "custom_components.mova_smart_litterbox.mqtt.asyncio.sleep",
                 new=AsyncMock(),
             ),
             self.assertRaises(asyncio.CancelledError),
@@ -319,11 +319,11 @@ class MqttProbeTests(unittest.TestCase):
         client.messages = messages()
         with (
             patch(
-                "custom_components.ha_mova_smart_litterbox.mqtt.aiomqtt.Client",
+                "custom_components.mova_smart_litterbox.mqtt.aiomqtt.Client",
                 return_value=client,
             ) as mqtt_client,
             self.assertLogs(
-                "custom_components.ha_mova_smart_litterbox.mqtt",
+                "custom_components.mova_smart_litterbox.mqtt",
                 level="DEBUG",
             ) as logs,
         ):

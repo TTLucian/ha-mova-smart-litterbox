@@ -7,21 +7,21 @@ import aiohttp
 from homeassistant.const import EntityCategory
 from homeassistant.exceptions import HomeAssistantError
 
-from custom_components.ha_mova_smart_litterbox.api import (
+from custom_components.mova_smart_litterbox.api import (
     MovaApiClient,
     MovaApiError,
     _redact_log_data,
 )
-from custom_components.ha_mova_smart_litterbox.const import UNKNOWN_PROPERTY_COORDINATES
-from custom_components.ha_mova_smart_litterbox.schedule import SCHEDULE_DEFINITIONS
-from custom_components.ha_mova_smart_litterbox.select import (
+from custom_components.mova_smart_litterbox.const import UNKNOWN_PROPERTY_COORDINATES
+from custom_components.mova_smart_litterbox.schedule import SCHEDULE_DEFINITIONS
+from custom_components.mova_smart_litterbox.select import (
     MovaAirPurificationModeSelect,
     MovaLevelingAngleSelect,
     MovaLitterTypeSelect,
 )
-from custom_components.ha_mova_smart_litterbox.sensor import MovaUnknownPropertySensor
-from custom_components.ha_mova_smart_litterbox.switch import MovaSettingSwitch
-from custom_components.ha_mova_smart_litterbox.text import (
+from custom_components.mova_smart_litterbox.sensor import MovaUnknownPropertySensor
+from custom_components.mova_smart_litterbox.switch import MovaSettingSwitch
+from custom_components.mova_smart_litterbox.text import (
     MovaScheduleRawText,
     MovaUnknownPropertyText,
 )

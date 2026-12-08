@@ -6,14 +6,14 @@ from unittest.mock import AsyncMock, MagicMock
 from homeassistant.const import EntityCategory
 from homeassistant.exceptions import HomeAssistantError
 
-from custom_components.ha_mova_smart_litterbox.button import (
+from custom_components.mova_smart_litterbox.button import (
     MovaAddScheduleIntervalButton,
     MovaDeleteScheduleIntervalButton,
 )
-from custom_components.ha_mova_smart_litterbox.schedule import SCHEDULE_DEFINITIONS
-from custom_components.ha_mova_smart_litterbox.select import MovaScheduleSlotSelect
-from custom_components.ha_mova_smart_litterbox.switch import MovaScheduleEnabledSwitch
-from custom_components.ha_mova_smart_litterbox.time import MovaScheduleTimeEntity
+from custom_components.mova_smart_litterbox.schedule import SCHEDULE_DEFINITIONS
+from custom_components.mova_smart_litterbox.select import MovaScheduleSlotSelect
+from custom_components.mova_smart_litterbox.switch import MovaScheduleEnabledSwitch
+from custom_components.mova_smart_litterbox.time import MovaScheduleTimeEntity
 
 
 class ScheduleControlTests(unittest.TestCase):

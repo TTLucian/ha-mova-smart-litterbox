@@ -6,15 +6,15 @@ from unittest.mock import AsyncMock, MagicMock, patch
 
 import aiohttp
 
-from custom_components.ha_mova_smart_litterbox.api import (
+from custom_components.mova_smart_litterbox.api import (
     MovaApiClient,
     MovaDeviceOfflineError,
 )
-from custom_components.ha_mova_smart_litterbox.binary_sensor import (
+from custom_components.mova_smart_litterbox.binary_sensor import (
     MovaDeviceReachabilitySensor,
     MovaMqttConnectionSensor,
 )
-from custom_components.ha_mova_smart_litterbox.coordinator import (
+from custom_components.mova_smart_litterbox.coordinator import (
     MovaLitterboxCoordinator,
 )
 
