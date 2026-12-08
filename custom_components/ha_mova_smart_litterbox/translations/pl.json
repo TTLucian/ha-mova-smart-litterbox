@@ -1,0 +1,267 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "MOVA Smart Litterbox",
+        "description": "Wprowadź dane logowania do konta MOVA.",
+        "data": {
+          "email": "E-mail",
+          "password": "Hasło",
+          "country": "Kraj"
+        }
+      },
+      "select_device": {
+        "title": "Wybierz urządzenie",
+        "description": "Znaleziono wiele urządzeń. Wybierz kuwetę do dodania.",
+        "data": {
+          "did": "Urządzenie"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Ponowne uwierzytelnienie",
+        "description": "Sesja dla {email} wygasła. Wprowadź nowe hasło.",
+        "data": {
+          "password": "Hasło"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Nieprawidłowy e-mail lub hasło.",
+      "account_locked": "Konto tymczasowo zablokowane z powodu zbyt wielu nieudanych prób logowania. Spróbuj ponownie później.",
+      "cannot_connect": "Nie można połączyć się z API chmury MOVA.",
+      "no_devices": "Nie znaleziono urządzeń na tym koncie.",
+      "unknown": "Wystąpił nieoczekiwany błąd."
+    },
+    "abort": {
+      "already_configured": "To urządzenie jest już skonfigurowane.",
+      "device_not_found": "Nie znaleziono wybranego urządzenia.",
+      "reauth_successful": "Ponowne uwierzytelnienie zakończone powodzeniem."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "visits_today": {
+        "name": "Wizyty dzisiaj"
+      },
+      "avg_duration": {
+        "name": "Średni czas wizyty"
+      },
+      "visit_difference": {
+        "name": "Różnica wizyt względem wczoraj"
+      },
+      "device_status": {
+        "name": "Stan urządzenia"
+      },
+      "error_code": {
+        "name": "Kod błędu"
+      },
+      "firmware_version": {
+        "name": "Wersja firmware"
+      },
+      "serial_number": {
+        "name": "Numer seryjny"
+      },
+      "device_time": {
+        "name": "Czas urządzenia"
+      },
+      "last_visit": {
+        "name": "Ostatnia wizyta"
+      },
+      "consumable_1": {
+        "name": "Materiał eksploatacyjny 1 pozostałe dni"
+      },
+      "consumable_2": {
+        "name": "Materiał eksploatacyjny 2 pozostałe dni"
+      },
+      "consumable_3": {
+        "name": "Materiał eksploatacyjny 3 pozostałe dni"
+      },
+      "deodorizing_liquid": {
+        "name": "Płyn odświeżający"
+      },
+      "air_purification_filter": {
+        "name": "Pozostałe dni filtra powietrza"
+      },
+      "dnd_schedule_info": {
+        "name": "Informacje harmonogramu DND"
+      },
+      "dnd_fresh_air_schedule_info": {
+        "name": "Informacje harmonogramu świeżego powietrza DND"
+      },
+      "cleaning_schedule_info": {
+        "name": "Cleaning schedule info"
+      }
+    },
+    "switch": {
+      "soft_stool_mode": {
+        "name": "Tryb miękkiego stolca"
+      },
+      "dnd_mode": {
+        "name": "Nie przeszkadzać"
+      },
+      "child_mode": {
+        "name": "Blokada rodzicielska"
+      },
+      "key_light": {
+        "name": "Podświetlenie przycisków"
+      },
+      "key_tone": {
+        "name": "Dźwięk przycisków"
+      },
+      "setting_13": {
+        "name": "Ustawienie 13"
+      },
+      "auto_air_purification": {
+        "name": "Automatyczne oczyszczanie powietrza"
+      },
+      "deodorizing_auto_spray": {
+        "name": "Automatyczny spray odświeżający"
+      },
+      "cleaning_schedule_enabled": {
+        "name": "Cleaning schedule enabled"
+      },
+      "cleaning_schedule_monday": {
+        "name": "Cleaning schedule Monday"
+      },
+      "cleaning_schedule_tuesday": {
+        "name": "Cleaning schedule Tuesday"
+      },
+      "cleaning_schedule_wednesday": {
+        "name": "Cleaning schedule Wednesday"
+      },
+      "cleaning_schedule_thursday": {
+        "name": "Cleaning schedule Thursday"
+      },
+      "cleaning_schedule_friday": {
+        "name": "Cleaning schedule Friday"
+      },
+      "cleaning_schedule_saturday": {
+        "name": "Cleaning schedule Saturday"
+      },
+      "cleaning_schedule_sunday": {
+        "name": "Cleaning schedule Sunday"
+      },
+      "auto_firmware_update": {
+        "name": "Auto firmware update"
+      }
+    },
+    "select": {
+      "cleaning_mode": {
+        "name": "Tryb czyszczenia"
+      },
+      "air_purification_mode": {
+        "name": "Tryb oczyszczania powietrza"
+      },
+      "dnd_schedule_interval": {
+        "name": "Przedział harmonogramu DND"
+      },
+      "dnd_fresh_air_schedule_interval": {
+        "name": "Przedział świeżego powietrza DND"
+      },
+      "leveling_angle_test": {
+        "name": "Test kąta wyrównania"
+      },
+      "litter_type": {
+        "name": "Rodzaj żwirku"
+      },
+      "cleaning_schedule_interval": {
+        "name": "Cleaning schedule interval"
+      },
+      "weight_unit": {
+        "name": "Weight unit"
+      }
+    },
+    "number": {
+      "delay_cleaning": {
+        "name": "Opóźnione czyszczenie"
+      },
+      "deodorizing_spray_duration": {
+        "name": "Czas rozpylania odświeżacza"
+      }
+    },
+    "button": {
+      "manual_clean": {
+        "name": "Czyszczenie ręczne"
+      },
+      "empty": {
+        "name": "Opróżnij"
+      },
+      "level": {
+        "name": "Wyrównaj"
+      },
+      "manual_air_purification": {
+        "name": "Ręczne oczyszczanie powietrza"
+      },
+      "manual_deodorizing": {
+        "name": "Ręczna dezodoryzacja"
+      },
+      "cancel_action": {
+        "name": "Anuluj"
+      },
+      "pause_action": {
+        "name": "Wstrzymaj"
+      },
+      "continue_action": {
+        "name": "Kontynuuj"
+      },
+      "add_cleaning_schedule": {
+        "name": "Add cleaning schedule"
+      },
+      "delete_cleaning_schedule": {
+        "name": "Delete cleaning schedule"
+      }
+    },
+    "binary_sensor": {
+      "mqtt_broker_connection": {
+        "name": "Połączenie z brokerem MQTT MOVA"
+      },
+      "device_reachability": {
+        "name": "Dostępność urządzenia MOVA"
+      }
+    },
+    "time": {
+      "dnd_schedule_start_time": {
+        "name": "Początek harmonogramu DND"
+      },
+      "dnd_schedule_end_time": {
+        "name": "Koniec harmonogramu DND"
+      },
+      "dnd_fresh_air_schedule_start_time": {
+        "name": "Początek świeżego powietrza DND"
+      },
+      "dnd_fresh_air_schedule_end_time": {
+        "name": "Koniec świeżego powietrza DND"
+      },
+      "cleaning_schedule_time": {
+        "name": "Cleaning schedule time"
+      }
+    },
+    "text": {
+      "dnd_schedule_hex": {
+        "name": "Hex harmonogramu DND"
+      },
+      "dnd_fresh_air_schedule_hex": {
+        "name": "Hex harmonogramu świeżego powietrza DND"
+      },
+      "cleaning_schedule_hex": {
+        "name": "Cleaning schedule hex"
+      }
+    }
+  },
+  "services": {
+    "factory_reset": {
+      "name": "Factory reset",
+      "description": "Send the app-reported factory reset action. This is destructive and requires explicit confirmation.",
+      "fields": {
+        "entity_id": {
+          "name": "Device entity",
+          "description": "An entity belonging to the MOVA litter box to reset."
+        },
+        "confirm": {
+          "name": "Confirm factory reset",
+          "description": "Must be true to send the destructive reset action."
+        }
+      }
+    }
+  }
+}

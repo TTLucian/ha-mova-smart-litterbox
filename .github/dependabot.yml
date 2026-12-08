@@ -1,0 +1,60 @@
+version: 2
+
+updates:
+  # Split into groups rather than one "*" bucket. A single group puts a risky
+  # transitive bump in the same PR as safe ones, and one blocked update stalls
+  # every other update behind it.
+  - package-ecosystem: uv
+    directory: "/"
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    open-pull-requests-limit: 6
+    versioning-strategy: increase
+    labels:
+      - "dependencies"
+      - "python"
+    commit-message:
+      prefix: "chore(deps)"
+    ignore:
+      # Core exact-pins these shared runtime dependencies. Standalone bumps
+      # cannot resolve newer versions than Home Assistant supports.
+      - dependency-name: "aiohttp"
+      - dependency-name: "pyjwt"
+    groups:
+      # Framework and async libraries move together with Home Assistant. The
+      # repository must follow the versions Core resolves.
+      framework:
+        patterns:
+          - "homeassistant"
+          - "aiomqtt"
+      # Developer tooling only - nothing here reaches a user's install.
+      tooling:
+        patterns:
+          - "pytest"
+          - "pytest-asyncio"
+          - "pytest-cov"
+          - "types-PyYAML"
+          - "ruff"
+          - "mypy"
+          - "pre-commit"
+
+  # Actions are pinned by commit SHA in the workflows. Dependabot understands
+  # the trailing version comment and will open a PR with both the new SHA and
+  # the updated comment, so the pins do not silently go stale. This is what
+  # keeps the CI toolchain itself current.
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    labels:
+      - "dependencies"
+      - "github-actions"
+    commit-message:
+      prefix: "chore(ci)"
+    groups:
+      github-actions-dependencies:
+        patterns:
+          - "*"

@@ -1,0 +1,38 @@
+factory_reset:
+  fields:
+    entity_id:
+      required: true
+      selector:
+        entity:
+          integration: ha_mova_smart_litterbox
+    confirm:
+      required: true
+      default: false
+      selector:
+        boolean:
+
+calibrate_scale:
+  fields:
+    entity_id:
+      required: true
+      selector:
+        entity:
+          integration: ha_mova_smart_litterbox
+    confirm:
+      required: true
+      default: false
+      selector:
+        boolean:
+
+sync_timezone:
+  fields:
+    entity_id:
+      required: true
+      selector:
+        entity:
+          integration: ha_mova_smart_litterbox
+    confirm:
+      required: true
+      default: false
+      selector:
+        boolean:

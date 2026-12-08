@@ -1,0 +1,267 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "MOVA Smart Litterbox",
+        "description": "Voer je MOVA-accountgegevens in.",
+        "data": {
+          "email": "E-mail",
+          "password": "Wachtwoord",
+          "country": "Land"
+        }
+      },
+      "select_device": {
+        "title": "Apparaat selecteren",
+        "description": "Meerdere apparaten gevonden. Selecteer de kattenbak om toe te voegen.",
+        "data": {
+          "did": "Apparaat"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Opnieuw verifiëren",
+        "description": "Sessie verlopen voor {email}. Voer je nieuwe wachtwoord in.",
+        "data": {
+          "password": "Wachtwoord"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Ongeldig e-mailadres of wachtwoord.",
+      "account_locked": "Account tijdelijk vergrendeld vanwege te veel mislukte aanmeldpogingen. Probeer het later opnieuw.",
+      "cannot_connect": "Kan geen verbinding maken met de MOVA cloud-API.",
+      "no_devices": "Geen apparaten gevonden op dit account.",
+      "unknown": "Er is een onverwachte fout opgetreden."
+    },
+    "abort": {
+      "already_configured": "Dit apparaat is al geconfigureerd.",
+      "device_not_found": "Geselecteerd apparaat niet gevonden.",
+      "reauth_successful": "Opnieuw verifiëren geslaagd."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "visits_today": {
+        "name": "Bezoeken vandaag"
+      },
+      "avg_duration": {
+        "name": "Gemiddelde bezoekduur"
+      },
+      "visit_difference": {
+        "name": "Bezoekverschil ten opzichte van gisteren"
+      },
+      "device_status": {
+        "name": "Apparaatstatus"
+      },
+      "error_code": {
+        "name": "Foutcode"
+      },
+      "firmware_version": {
+        "name": "Firmwareversie"
+      },
+      "serial_number": {
+        "name": "Serienummer"
+      },
+      "device_time": {
+        "name": "Apparaattijd"
+      },
+      "last_visit": {
+        "name": "Laatste bezoek"
+      },
+      "consumable_1": {
+        "name": "Verbruiksartikel 1 resterende dagen"
+      },
+      "consumable_2": {
+        "name": "Verbruiksartikel 2 resterende dagen"
+      },
+      "consumable_3": {
+        "name": "Verbruiksartikel 3 resterende dagen"
+      },
+      "deodorizing_liquid": {
+        "name": "Deodoriserende vloeistof"
+      },
+      "air_purification_filter": {
+        "name": "Resterende dagen luchtfilter"
+      },
+      "dnd_schedule_info": {
+        "name": "DND-schema-info"
+      },
+      "dnd_fresh_air_schedule_info": {
+        "name": "DND-frisse-lucht-schema-info"
+      },
+      "cleaning_schedule_info": {
+        "name": "Cleaning schedule info"
+      }
+    },
+    "switch": {
+      "soft_stool_mode": {
+        "name": "Zachte ontlasting-modus"
+      },
+      "dnd_mode": {
+        "name": "Niet storen"
+      },
+      "child_mode": {
+        "name": "Kinderslot"
+      },
+      "key_light": {
+        "name": "Toetsverlichting"
+      },
+      "key_tone": {
+        "name": "Toetsentoon"
+      },
+      "setting_13": {
+        "name": "Instelling 13"
+      },
+      "auto_air_purification": {
+        "name": "Automatische luchtzuivering"
+      },
+      "deodorizing_auto_spray": {
+        "name": "Automatische deodorantspray"
+      },
+      "cleaning_schedule_enabled": {
+        "name": "Cleaning schedule enabled"
+      },
+      "cleaning_schedule_monday": {
+        "name": "Cleaning schedule Monday"
+      },
+      "cleaning_schedule_tuesday": {
+        "name": "Cleaning schedule Tuesday"
+      },
+      "cleaning_schedule_wednesday": {
+        "name": "Cleaning schedule Wednesday"
+      },
+      "cleaning_schedule_thursday": {
+        "name": "Cleaning schedule Thursday"
+      },
+      "cleaning_schedule_friday": {
+        "name": "Cleaning schedule Friday"
+      },
+      "cleaning_schedule_saturday": {
+        "name": "Cleaning schedule Saturday"
+      },
+      "cleaning_schedule_sunday": {
+        "name": "Cleaning schedule Sunday"
+      },
+      "auto_firmware_update": {
+        "name": "Auto firmware update"
+      }
+    },
+    "select": {
+      "cleaning_mode": {
+        "name": "Reinigingsmodus"
+      },
+      "air_purification_mode": {
+        "name": "Luchtreinigingsmodus"
+      },
+      "dnd_schedule_interval": {
+        "name": "DND-schema-interval"
+      },
+      "dnd_fresh_air_schedule_interval": {
+        "name": "DND-frisse-lucht-interval"
+      },
+      "leveling_angle_test": {
+        "name": "Test egalisatiehoek"
+      },
+      "litter_type": {
+        "name": "Soort kattenbakvulling"
+      },
+      "cleaning_schedule_interval": {
+        "name": "Cleaning schedule interval"
+      },
+      "weight_unit": {
+        "name": "Weight unit"
+      }
+    },
+    "number": {
+      "delay_cleaning": {
+        "name": "Vertraagde reiniging"
+      },
+      "deodorizing_spray_duration": {
+        "name": "Duur deodorantspray"
+      }
+    },
+    "button": {
+      "manual_clean": {
+        "name": "Handmatig reinigen"
+      },
+      "empty": {
+        "name": "Legen"
+      },
+      "level": {
+        "name": "Egaliseren"
+      },
+      "manual_air_purification": {
+        "name": "Handmatige luchtreiniging"
+      },
+      "manual_deodorizing": {
+        "name": "Handmatig deodoriseren"
+      },
+      "cancel_action": {
+        "name": "Annuleren"
+      },
+      "pause_action": {
+        "name": "Pauzeren"
+      },
+      "continue_action": {
+        "name": "Doorgaan"
+      },
+      "add_cleaning_schedule": {
+        "name": "Add cleaning schedule"
+      },
+      "delete_cleaning_schedule": {
+        "name": "Delete cleaning schedule"
+      }
+    },
+    "binary_sensor": {
+      "mqtt_broker_connection": {
+        "name": "MOVA MQTT-brokerverbinding"
+      },
+      "device_reachability": {
+        "name": "Bereikbaarheid MOVA-apparaat"
+      }
+    },
+    "time": {
+      "dnd_schedule_start_time": {
+        "name": "Starttijd DND-schema"
+      },
+      "dnd_schedule_end_time": {
+        "name": "Eindtijd DND-schema"
+      },
+      "dnd_fresh_air_schedule_start_time": {
+        "name": "Starttijd DND-frisse lucht"
+      },
+      "dnd_fresh_air_schedule_end_time": {
+        "name": "Eindtijd DND-frisse lucht"
+      },
+      "cleaning_schedule_time": {
+        "name": "Cleaning schedule time"
+      }
+    },
+    "text": {
+      "dnd_schedule_hex": {
+        "name": "DND-schema hex"
+      },
+      "dnd_fresh_air_schedule_hex": {
+        "name": "DND-frisse-lucht-schema hex"
+      },
+      "cleaning_schedule_hex": {
+        "name": "Cleaning schedule hex"
+      }
+    }
+  },
+  "services": {
+    "factory_reset": {
+      "name": "Factory reset",
+      "description": "Send the app-reported factory reset action. This is destructive and requires explicit confirmation.",
+      "fields": {
+        "entity_id": {
+          "name": "Device entity",
+          "description": "An entity belonging to the MOVA litter box to reset."
+        },
+        "confirm": {
+          "name": "Confirm factory reset",
+          "description": "Must be true to send the destructive reset action."
+        }
+      }
+    }
+  }
+}

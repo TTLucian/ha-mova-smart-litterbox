@@ -1,0 +1,12 @@
+{
+  "domain": "ha_mova_smart_litterbox",
+  "name": "MOVA Smart Litterbox",
+  "codeowners": ["@TTLucian"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/TTLucian/ha-mova-smart-litterbox",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/TTLucian/ha-mova-smart-litterbox/issues",
+  "requirements": ["aiomqtt>=2.5.0"],
+  "version": "1.0.0"
+}
