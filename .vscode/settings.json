@@ -44,6 +44,8 @@
   // 4. CENTRAL VENV ACTIVATION
   // Replaces your manual HA-WSL path with the new HA-UV hub
   "terminal.integrated.env.linux": {
+    "LANG": "C.UTF-8",
+    "LC_ALL": "C.UTF-8",
     "VIRTUAL_ENV": "${workspaceFolder}/.venv",
     "PATH": "${workspaceFolder}/.venv/bin:${env:PATH}"
   },

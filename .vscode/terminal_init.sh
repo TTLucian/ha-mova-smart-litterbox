@@ -7,6 +7,8 @@
 
 # 2. Ensure uv is in the path (standard 2026 installation path)
 export PATH="$HOME/.local/bin:$PATH"
+export LANG=C.UTF-8
+export LC_ALL=C.UTF-8
 
 # 3. Activate the repository-local .venv environment if available
 if [[ -d "${PWD}/.venv" ]]; then
