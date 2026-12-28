@@ -23,7 +23,7 @@ dev = [
     "aiomqtt>=2.5.0",
     "aiohttp>=3.14.3,<4.0.0",
     "pre-commit",
-    "shellcheck-py>=0.11.0",
+    "shellcheck-py>=0.12.0.1",
 ]
 
 [tool.coverage.report]
